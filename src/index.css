@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  
+  --color-primary: #2563EB;
+  --color-bg: #F3F4F6;
+  --color-panel: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-text-main: #111827;
+  --color-text-muted: #6B7280;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text-main antialiased;
+  }
+}
+
+.panel-card {
+  @apply bg-panel rounded-xl border border-border shadow-sm overflow-hidden;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center px-4 py-2 rounded-md text-sm font-medium transition-colors border border-border bg-panel text-text-main hover:bg-zinc-50 active:scale-95;
+}
+
+.btn-primary {
+  @apply bg-primary text-white border-none hover:bg-blue-600;
+}
+
